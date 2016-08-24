@@ -3,6 +3,7 @@
 ## Usage: python Scaner.py -d google.com -p 80,20...
 
 ### Arguments:
+* **-h --help** 
 * **-d --destination** = -d google.com
 * **-p --ports** ports = -p 80,22,21
 * **-o --output** to txt file = -o
