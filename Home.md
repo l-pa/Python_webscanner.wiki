@@ -1,4 +1,4 @@
-# **Welcome to the Python_webscanner wiki!**
+# **Welcome to the wiki!**
 
 ## Usage: python Scaner.py -d google.com -p 80,20...
 
