@@ -1,1 +1,1 @@
-_Python's numbers are actually measuring phrases such as “I can't imagine why I spent all those years using crap before I discovered Python!” and “Fuck yeah! There's a package for that, too!” and “I hate myself for making my programming so easy” and “Shit! I did that in only four lines!”_
+_“I can't imagine why I spent all those years using crap before I discovered Python!” and “Fuck yeah! There's a package for that, too!” and “I hate myself for making my programming so easy” and “Shit! I did that in only four lines!”_ -
