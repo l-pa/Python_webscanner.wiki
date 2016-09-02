@@ -9,14 +9,12 @@
 * **-r --robots** = Scan robots
 * **-w --whois** = Scan whois
 * **-o --output** to txt file = -o
-* **-t --telnet** WIP
 
 ### Scan:
 * IP adress
 * Ports
 * Robots
 * Whos
-* WIP Telnet
 
 ### Dependencies:
 * tld
